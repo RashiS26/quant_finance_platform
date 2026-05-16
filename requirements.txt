@@ -1,0 +1,16 @@
+plotly>=5.20
+scikit-learn>=1.4
+torch>=2.2
+transformers>=4.39
+vaderSentiment>=3.3
+newsapi-python>=0.2.7
+scipy>=1.12
+cvxpy>=1.4
+python-dotenv>=1.0
+ta>=0.11
+streamlit>=1.32
+yfinance>=0.2.38
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+requests
